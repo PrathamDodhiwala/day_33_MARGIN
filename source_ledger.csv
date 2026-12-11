@@ -1,0 +1,4 @@
+period,revenue,cogs,opex,depreciation,interest,tax,ar,inventory,ap,capex,short_debt,long_debt,dividend,equity_issue
+FY2024,1800,1170,350,60,40,45,210,250,180,120,90,340,35,0
+FY2025,2100,1390,410,70,48,45.5,280,340,210,160,120,400,40,0
+FY2026,2400,1630,480,80,60,37.5,380,460,250,200,180,470,35,0

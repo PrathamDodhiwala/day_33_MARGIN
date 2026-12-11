@@ -1,0 +1,11 @@
+scenario,price_change,volume_change,material_change,labour_change,fixed_change,p1_volume_change,p5_volume_change,extra_discount
+Base,0,0,0,0,0,0,0,0
+Price +5%,0.05,0,0,0,0,0,0,0
+Price -5%,-0.05,0,0,0,0,0,0,0
+Materials +10%,0,0,0.1,0,0,0,0,0
+Labour +10%,0,0,0,0.1,0,0,0,0
+Volume -10%,0,-0.1,0,0,0,0,0,0
+Fixed +10%,0,0,0,0,0.1,0,0,0
+Mix shift,0,0,0,0,0,0.1,-0.1,0
+Capacity expansion,0,0.1,0,0,0.05,0,0,0
+Discount campaign,0,0.08,0,0,0,0,0,0.05

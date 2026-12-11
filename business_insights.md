@@ -1,0 +1,11 @@
+# CFO and management accounting insights
+- EBIT margin is 8.75%, down from FY2024 12.22% and FY2025 10.95%; gross margin 32.08% vs 35% FY2024. Revenue growth does not imply stronger margins.
+- Contribution INR 952 lakh covers fixed costs 742 lakh. Break-even revenue INR 1870.59 lakh; safety buffer INR 529.41 lakh (22.06%). DOL 4.53x; a 10% uniform volume decline reduces EBIT by 95.2 lakh under stable unit costs.
+- Precision valves have highest absolute contribution (323.79 lakh) and allocated EBIT (102.01 lakh); industrial pumps close behind on EBIT (101.52 lakh), highest EBIT margin 17.62%. Control panels highest contribution per unit (11,501.17 INR) but resource intensity matters.
+- Filter modules show allocated EBIT −24.88 lakh yet contribution +68.91 lakh. Discontinuation only beneficial if avoidable fixed cost plus alternative contribution exceeds lost contribution. Investigate pricing, materials, packaging and service before removal.
+- Material spend 717.2 lakh is largest variable manufacturing cost; a 10% rise reduces EBIT by 71.72 lakh. Negotiate purchase terms, reduce scrap, improve yield; check supplier quality and cash consequences in CASHFLOW.
+- OEM has largest contribution (438.26 lakh); distributors lower CM ratio (38.48%) than OEM (40.58%) and direct enterprise (39.68%) due to modelled cost-to-serve. Evaluate discounts and logistics contracts, not just sales totals.
+- Historical allocated capacity 21,732 units; actual 16,082 units (74.00% aggregate). Idle capacity may not imply all resources are available simultaneously. Evaluate labour and machine constraints before expanding capacity.
+- +5% price at unchanged volume gives EBIT 330 lakh; −5% price 90 lakh. Discount campaign (+8% volume, extra 5% off net price) gives EBIT 156.56 lakh: not attractive versus baseline without strategic benefits. Verify demand elasticity and incremental costs before price changes.
+- Pilot constrained optimum: [68, 75, 51, 20, 20] units, contribution INR 2,186,042.69; material fully utilised; labour and machine each have one hour spare. Use this as demonstrator, not full-year schedule.
+- Capacity expansion sensitivity EBIT 268.10 lakh ignores capex and financing; evaluate investment and liquidity separately.

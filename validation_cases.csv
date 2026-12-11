@@ -1,0 +1,34 @@
+test_id,description,calculation,expected,tolerance,actual_application,status
+M01,Normal EBIT,R-V-F,210,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M02,Operating loss,100-80-30,-10,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M03,Zero sales,0-0-30,-30,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M04,Zero sales ratio,0/0,N/M,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M05,Zero fixed,F=0 C>0 BE revenue,0,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M06,Negative contribution,R100 V110 F20 BE,N/M,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M07,Zero contribution,R100 V100 F20 BE,N/M,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M08,Price +5%,Scenario EBIT,330.0000000000007,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M09,Price -5%,Scenario EBIT,90.00000000000023,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M10,Materials +10%,Scenario EBIT,138.2799999999993,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M11,Labour +10%,Scenario EBIT,170.87999999999965,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M12,Volume -10%,Scenario EBIT,114.80000000000314,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M13,Fixed +10%,Scenario EBIT,135.79999999999927,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M14,Mix shift,Scenario EBIT,235.48806349206325,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M15,Capacity expansion,Scenario EBIT,268.0999999999998,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M16,Discount campaign,Scenario EBIT,156.5600000000004,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M17,Break-even revenue,F/CM ratio,1870.5882352941176,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M18,Break-even units,F*Q/CM,12534.5,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M19,Target EBIT 100,(F+100)*Q/CM,14223.785714285714,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M20,Margin of safety,R-BE,529.4117647058824,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M21,MOS ratio,(R-BE)/R,0.22058823529411767,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M22,Operating leverage,CM/EBIT,4.533333333333333,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M23,Weighted mix,Sum unit shares,1,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M24,Allocation,Pools less allocations,0,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M25,Capacity,Reject above capacity,Reject,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M26,Optimisation,Maximum integer contribution INR,2186042.693885724,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M27,Optimisation feasibility,Resource and demand bounds,Feasible,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M28,Missing input,Missing unit price,Reject,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M29,Revenue reconciliation,Revenue less 2400,0,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M30,COGS reconciliation,COGS less 1630,0,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M31,Cash opex reconciliation,Cash opex less 480,0,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M32,Inventory example,100 produced 80 sold fixed OH1000; absorption less marginal,200,1e-6 numeric; optimisation INR 0.01; exact text,,Pending
+M33,Negative EBIT leverage,Contribution / negative EBIT,N/M,1e-6 numeric; optimisation INR 0.01; exact text,,Pending

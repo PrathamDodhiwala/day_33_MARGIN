@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pandas
+numpy
+scipy>=1.11
